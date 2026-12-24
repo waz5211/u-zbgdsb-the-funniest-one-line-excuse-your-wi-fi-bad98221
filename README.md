@@ -1,6 +1,8 @@
 # The Funniest One-Line Excuse Your Wi-Fi Gives
 
-[![make.fun](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/badge.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
+[![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/waz5211/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/rank.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/waz5211/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/reward.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221)
 
 > I currently have 47 devices connected, and emotionally, you rank 48th.
 
